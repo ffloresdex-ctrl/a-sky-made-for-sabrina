@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <!-- ==========================================
+         A SKY MADE FOR SABRINA
+         Creado con amor ❤️
+    =========================================== -->
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+    <title>A Sky Made For Sabrina ❤️</title>
+
+    <meta name="description"
+        content="Una página creada especialmente para Sabrina.">
+
+    <meta name="theme-color" content="#090b1d">
+
+    <!-- =========================
+            Google Fonts
+    ========================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <!-- Elegante + Coreano -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&family=Noto+Serif+KR:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- =========================
+            Icons
+    ========================== -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================================
+                PRELOADER
+    =========================================== -->
+
+    <div id="preloader">
+
+        <div class="loader">
+
+            <div class="moon-loader"></div>
+
+            <h2>
+                A Sky Made For Sabrina
+            </h2>
+
+            <p>
+                Preparando una noche llena de estrellas...
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ==========================================
+                MUSIC
+    =========================================== -->
+
+    <audio
+        id="backgroundMusic"
+        loop>
+
+        <source
+            src="music/song.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+    <!-- ==========================================
+                CURSOR GLOW
+    =========================================== -->
+
+    <div id="cursorGlow"></div>
+
+    <!-- ==========================================
+            SHOOTING STARS
+    =========================================== -->
+
+    <div id="meteorContainer"></div>
+
+    <!-- ==========================================
+            PARTICLES
+    =========================================== -->
+
+    <div id="particles"></div>
+
+    <!-- ==========================================
+            STARS
+    =========================================== -->
+
+    <div id="stars"></div>
+
+    <div id="stars2"></div>
+
+    <div id="stars3"></div>
+
+    <!-- ==========================================
+            MOON
+    =========================================== -->
+
+    <div class="moon">
+
+        <div class="moon-glow"></div>
+
+    </div>
+
+    <!-- ==========================================
+            FLOATING FLOWERS
+    =========================================== -->
+
+    <div id="flowerContainer"></div>
+
+    <!-- ==========================================
+            NAVBAR
+    =========================================== -->
+
+    <header id="header">
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <i class="fa-solid fa-moon"></i>
+
+                <span>
+                    A Sky Made For Sabrina
+                </span>
+
+            </div>
+
+<ul class="nav-links">
+
+    <li>
+        <a href="#home">
+            Inicio
+        </a>
+    </li>
+
+    <li>
+        <a href="#story">
+            Esta Noche
+        </a>
+    </li>
+
+    <li>
+        <a href="#letter">
+            Un Regalo
+        </a>
+    </li>
+
+    <li>
+        <a href="#gallery">
+            Galería
+        </a>
+    </li>
+
+    <li>
+        <a href="#music">
+            Melodía
+        </a>
+    </li>
+
+    <li>
+        <a href="#countdown">
+            Cumpleaños
+        </a>
+    </li>
+
+</ul>
+
+            <button
+                id="menuButton">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+    <!-- ==========================================
+            HERO
+    =========================================== -->
+
+    <section
+        id="home"
+        class="hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+<p class="hero-subtitle">
+
+    Esta noche el universo
+    tiene algo muy especial que celebrar.
+
+</p>
+
+            <h1>
+
+                A Sky
+                <br>
+                Made
+                <br>
+                For Sabrina
+
+            </h1>
+
+<p class="hero-description">
+
+    Hay personas que simplemente pasan por el mundo.
+
+    Pero también existen personas capaces de hacerlo
+    un lugar más bonito con su forma de ser.
+
+    Hoy este pequeño rincón del universo fue creado
+    para celebrar una de ellas.
+
+    Porque esta noche,
+    cada estrella,
+    cada rayo de luna
+    y cada tulipán
+    tienen un solo propósito:
+
+    Recordarte lo increíble que eres.
+
+</p>
+
+            <div class="hero-buttons">
+
+                <button
+                    id="startJourney">
+
+✨ Descubrir mi cielo
+
+                </button>
+
+                <button
+                    id="playMusic">
+
+                    <i class="fa-solid fa-music"></i>
+
+🎵 Escuchar la melodía
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="scroll-indicator">
+
+            <span>
+
+                Desliza
+
+            </span>
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </div>
+
+    </section>
+
+        <!-- ==========================================
+             ESTA NOCHE
+    =========================================== -->
+
+    <section
+        id="story"
+        class="story-section">
+
+        <div class="section-title">
+
+<span>Esta Noche</span>
+
+<h2>Esta noche el cielo tiene una razón para brillar</h2>
+
+<p>
+
+<p>
+Hay noches que pasan desapercibidas.
+
+Pero también existen noches capaces
+de guardar un recuerdo para siempre.
+
+Hoy es una de ellas.
+
+Porque el universo celebra
+la existencia de alguien muy especial.
+</p>
+
+        </div>
+
+        <div class="timeline">
+
+            <!-- Evento 1 -->
+
+<article class="timeline-card">
+
+    <div class="timeline-icon">
+        🌙
+    </div>
+
+    <div class="timeline-content">
+
+        <span class="timeline-date">
+            Esta noche
+        </span>
+
+        <h3>
+            El cielo tiene una razón para brillar.
+        </h3>
+
+        <p>
+
+            Hay noches que pasan desapercibidas.
+
+            Pero también existen noches capaces
+            de guardar un recuerdo para siempre.
+
+            Hoy es una de ellas.
+
+            Porque el universo celebra
+            la existencia de alguien muy especial.
+
+        </p>
+
+    </div>
+
+</article>
+
+<article class="timeline-card">
+
+    <div class="timeline-icon">
+        ✨
+    </div>
+
+    <div class="timeline-content">
+
+        <span class="timeline-date">
+            Un pequeño deseo
+        </span>
+
+        <h3>
+            Que nunca pierdas tu luz.
+        </h3>
+
+        <p>
+
+            Que cada nuevo año
+            llegue con más sonrisas.
+
+            Con nuevas oportunidades.
+
+            Con personas que valoren
+            tu forma de ser.
+
+            Y con momentos que hagan
+            que mirar atrás siempre valga la pena.
+
+        </p>
+
+    </div>
+
+</article>
+
+<article class="timeline-card">
+
+    <div class="timeline-icon">
+        🌷
+    </div>
+
+    <div class="timeline-content">
+
+        <span class="timeline-date">
+            Solo para ti
+        </span>
+
+        <h3>
+            Este cielo lleva tu nombre.
+        </h3>
+
+        <p>
+
+            Cada estrella.
+
+            Cada destello.
+
+            Cada rayo de luna.
+
+            Cada tulipán.
+
+            Todo forma parte
+            de un pequeño universo
+            creado para recordarte
+            que eres una persona increíble.
+
+            Feliz cumpleaños, Sabrina.
+
+        </p>
+
+    </div>
+
+</article>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+            CARTA
+    =========================================== -->
+
+    <section
+        id="letter"
+        class="letter-section">
+
+<div class="section-title">
+
+    <span>Un regalo entre las estrellas</span>
+
+    <h2>Lo que el cielo quiere decirte</h2>
+
+    <p>
+
+        Hay palabras que se olvidan.
+
+        Pero también existen palabras
+        capaces de acompañarnos durante años.
+
+        Esta noche,
+        el cielo quiso regalarte algunas.
+
+    </p>
+
+</div>
+
+        <div class="letter-wrapper">
+
+            <div class="letter-paper">
+
+                <div class="letter-decoration"></div>
+
+                <h3>Feliz cumpleaños, Sabrina ✨</h3>
+
+                <div class="letter-content">
+
+<p>
+
+Sabrina...
+
+</p>
+
+<p>
+
+Esta noche el cielo parece un poco más brillante.
+
+No porque tenga más estrellas.
+
+Sino porque hoy celebra la existencia de alguien muy especial.
+
+</p>
+
+<p>
+
+Ojalá nunca olvides el valor que tienes.
+
+La forma en la que sonríes.
+
+La fuerza con la que enfrentas cada nuevo reto.
+
+Y esa luz tan bonita que llevas contigo.
+
+</p>
+
+<p>
+
+Que este nuevo año esté lleno de momentos inolvidables.
+
+De tranquilidad.
+
+De sueños cumplidos.
+
+De personas que te quieran de verdad.
+
+Y de muchas razones para sonreír.
+
+</p>
+
+<p>
+
+Si alguna vez una noche parece demasiado oscura,
+
+levanta la mirada.
+
+Siempre habrá una luna,
+
+una estrella,
+
+o un pequeño destello
+
+recordándote que incluso en la oscuridad existe belleza.
+
+</p>
+
+<p>
+
+Gracias por existir.
+
+Gracias por hacer que este pequeño universo tenga sentido.
+
+Y gracias por inspirar un regalo que fue creado únicamente para ti.
+
+</p>
+
+<p>
+
+Feliz cumpleaños, Sabrina.
+
+Que el cielo siempre encuentre una forma de iluminar tu camino.
+
+🌙✨🌷
+
+</p>
+
+                    <p class="signature">
+
+                        Con mucho cariño ❤️
+
+                        <br>
+
+                        Frank
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+        <!-- ==========================================
+            GALERÍA
+    =========================================== -->
+
+    <section
+        id="gallery"
+        class="gallery-section">
+
+        <div class="section-title">
+
+<span>Pequeños instantes</span>
+
+<h2>La belleza de ser tú</h2>
+
+<p>
+No hacen falta miles de fotografías
+para recordar a alguien especial.
+
+Basta con unos cuantos instantes
+para descubrir una sonrisa,
+una mirada
+y una esencia capaz
+de iluminar cualquier lugar.
+</p>
+
+        </div>
+
+        <div class="gallery-grid">
+
+            <figure class="gallery-item large">
+<img src="images/photo1.jpg" alt="Una sonrisa que ilumina">
+            </figure>
+
+            <figure class="gallery-item">
+<img src="images/photo2.jpg" alt="La belleza de ser tú">
+            </figure>
+
+            <figure class="gallery-item">
+<img src="images/photo3.jpg" alt="Una mirada llena de luz">
+            </figure>
+
+            <figure class="gallery-item tall">
+<img src="images/photo4.jpg" alt="Elegancia en cada instante">
+            </figure>
+
+            <figure class="gallery-item">
+<img src="images/photo5.jpg" alt="Un recuerdo para siempre">
+            </figure>
+
+            <figure class="gallery-item">
+<img src="images/photo6.jpg" alt="Donde florecen las sonrisas">
+            </figure>
+
+            <figure class="gallery-item">
+<img src="images/photo7.jpg" alt="Más brillante que las estrellas">
+            </figure>
+
+            <figure class="gallery-item wide">
+<img src="images/photo8.jpg" alt="Feliz cumpleaños, Sabrina">
+            </figure>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+            VISOR DE IMÁGENES
+    =========================================== -->
+
+    <div id="lightbox">
+
+        <button id="closeLightbox">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+        <button id="previousImage">
+
+            <i class="fa-solid fa-chevron-left"></i>
+
+        </button>
+
+        <img
+            id="lightboxImage"
+            src=""
+            alt="">
+
+        <button id="nextImage">
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+        </button>
+
+    </div>
+
+    <!-- ==========================================
+            MÚSICA
+    =========================================== -->
+
+    <section
+        id="music"
+        class="music-section">
+
+        <div class="section-title">
+
+            <span>Capítulo IV</span>
+
+            <h2>Espero y si te guste</h2>
+
+            <p>
+                Algunas canciones duran unos minutos.
+                Otras permanecen toda la vida.
+            </p>
+
+        </div>
+
+        <div class="music-card">
+
+            <div class="music-cover">
+
+                <i class="fa-solid fa-compact-disc"></i>
+
+            </div>
+
+            <div class="music-info">
+
+                <h3>Our Sky</h3>
+
+                <p>
+                    Una melodía para acompañar este día.
+                </p>
+
+                <div class="music-controls">
+
+                    <button id="playSong">
+
+                        <i class="fa-solid fa-play"></i>
+
+                    </button>
+
+                    <button id="pauseSong">
+
+                        <i class="fa-solid fa-pause"></i>
+
+                    </button>
+
+                    <button id="restartSong">
+
+                        <i class="fa-solid fa-rotate-left"></i>
+
+                    </button>
+
+                </div>
+
+                <div class="music-progress">
+
+                    <div id="progressBar"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+            SE ACABO LA CUENTA REGRESIVA
+    =========================================== -->
+
+    <section
+        id="countdown"
+        class="countdown-section">
+
+        <div class="section-title">
+
+            <span>Capítulo V</span>
+
+            <h2>Se Acabo LaCuenta Regresiva</h2>
+
+            <p>
+                Esperando el próximo cumpleaños de Sabrina.
+            </p>
+
+        </div>
+
+        <div class="countdown-container">
+
+            <div class="time-box">
+
+                <h3 id="days">00</h3>
+
+                <span>Días</span>
+
+            </div>
+
+            <div class="time-box">
+
+                <h3 id="hours">00</h3>
+
+                <span>Horas</span>
+
+            </div>
+
+            <div class="time-box">
+
+                <h3 id="minutes">00</h3>
+
+                <span>Minutos</span>
+
+            </div>
+
+            <div class="time-box">
+
+                <h3 id="seconds">00</h3>
+
+                <span>Segundos</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+            FRASE FINAL
+    =========================================== -->
+
+    <section
+        class="final-message">
+
+        <div class="final-content">
+
+            <h2>
+
+                Siempre habrá un cielo
+                hecho para ti.
+
+            </h2>
+
+            <p>
+
+                No importa dónde estés.
+
+                Mientras exista una luna,
+                una estrella
+                y un recuerdo,
+
+                siempre habrá un lugar
+                donde podamos volver
+                a encontrarnos.
+
+            </p>
+
+        </div>
+
+    </section>
+
+        <!-- ==========================================
+            MENSAJE FLOTANTE
+    =========================================== -->
+
+    <div id="loveQuote">
+
+        <i class="fa-solid fa-heart"></i>
+
+        <span>
+            Cada estrella guarda un pedacito del cielo dedicado a ti.
+        </span>
+
+    </div>
+
+    <!-- ==========================================
+            BOTÓN VOLVER ARRIBA
+    =========================================== -->
+
+    <button
+        id="backToTop"
+        aria-label="Volver arriba">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+    <!-- ==========================================
+            FOOTER
+    =========================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-logo">
+
+                <i class="fa-solid fa-moon"></i>
+
+                <h2>
+                    A Sky Made For Sabrina
+                </h2>
+
+            </div>
+
+            <p>
+
+                Creado especialmente para Sabrina.
+                Que cada estrella le recuerde lo increíble que es.
+
+            </p>
+
+            <div class="footer-stars">
+
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+
+            </div>
+
+            <p class="copyright">
+
+                © 2026 · Made with ❤️ by Frank
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- CONTENEDORES DE EFECTOS -->
+
+    <div id="floatingHearts"></div>
+
+    <div id="floatingSparkles"></div>
+
+    <div id="floatingPetals"></div>
+
+    <div id="notificationContainer"></div>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
